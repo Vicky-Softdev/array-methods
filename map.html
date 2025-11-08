@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+           font-family:Arial, Helvetica, sans-serif; 
+           margin: 20px;
+           background-color:white;
+        }
+        .container{
+            text-align: center;
+            margin-top: 30px;
+            max-width: 800px;
+            padding: 20px;
+
+        }
+        .output-box{
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 10px;
+            background-color: blue;
+        }
+        h1{
+            color: blue;
+        }
+        p{
+            color: blue;
+        }
+        button{
+             background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 5px;
+        }
+        button:hover{
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Array Map Method</h1>
+        <P>Use the <strong>Map()</strong>method to create a new array by transforming each element</P>
+        <div>
+            <button onclick="applyMap()">Apply Map</button>
+            <button onclick="reset()">Reset</button>
+        </div>
+        <div class="output-box"
+             id="outputBox">
+            Original Array:[4,6,8,10]
+        </div>
+
+    </div>
+   <script>
+    const array = [4,6,8,10];
+
+    function applyMap() {
+      const transformed = array.map((num) => num * 2);
+      document.getElementById("outputBox").textContent =
+        "Transformed Array: " + transformed.join(", ");
+    }
+
+    function reset() {
+      document.getElementById("outputBox").textContent =
+        "Original Array: [4,6,8,10]";
+    }
+  </script>
+</body>
+</html>
